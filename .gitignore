@@ -1,10 +1,87 @@
-grab_*.py
-.vscode/
-.mypy_cache/
-__pycache__/
-examples/
-chrome_profiles/
-*.py[co]
+# Certificados Digitais e Chaves Privadas (SEGURANCA MAXIMA)
+Cerificados/
+Certificados/
+certificados/
+*.pfx
+*.p12
+*.key
+*.pem
+*.crt
+*.csr
+*.cer
 
-.DS_Store
+# Banco de Dados Local SQLite
+*.db
+*.db-journal
+*.sqlite
+*.sqlite3
+cita_saas.db
+backend/cita_saas.db
+
+# Variaveis de Ambiente e Segredos
+.env
+.env.local
+.env.*.local
+
+# Python / Ambientes Virtuais
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+venv/
+.venv/
+env/
+ENV/
+backend/venv/
+backend/.venv/
+.mypy_cache/
+.pytest_cache/
+
+# Playwright & Browsers
+.playwright/
+playwright-report/
+test-results/
+
+# Logs e Artefatos gerados
+backend/logs/*.log
+backend/logs/*.txt
+backend/artifacts/*.pdf
+backend/artifacts/*.png
+logs/
+artifacts/
+*.log
+chrome_profiles/
 chromedriver
+grab_*.py
+examples/
+
+# Node / Frontend
+node_modules/
+frontend/node_modules/
+.npm
+.eslintcache
+frontend/dist/
+
+# IDEs e Sistema Operacional
+.vscode/
+.idea/
+*.swp
+*.swo
+.DS_Store
+Thumbs.db
